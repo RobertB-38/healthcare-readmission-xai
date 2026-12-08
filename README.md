@@ -2,9 +2,9 @@
 
 Predicting 30/60/90-day hospital readmission on MIMIC-IV, and a validation framework for deciding which explanation of those predictions can be trusted.
 
-**Authors:** Robert Borkar, Niket Ahire (MSc Computing, Data Analytics, Dublin City University, 2025-26)
-**Supervision:** Prof Martin Crane (to June 2026), Prof Mark Roantree (from June 2026)
-**Status:** Submitted and defended, August 2026. The paper is in [`docs/`](docs/).
+- **Authors:** Robert Borkar, Niket Ahire (MSc Computing, Data Analytics, Dublin City University, 2025-26)
+- **Supervision:** Prof Martin Crane (to June 2026), Prof Mark Roantree (from June 2026)
+- **Status:** Submitted and defended, August 2026. The paper is in [`docs/`](docs/).
 
 > **Data:** no patient data, trained models or derived row-level files are stored here (MIMIC-IV data use agreement). Access MIMIC-IV v3.1 through [PhysioNet](https://physionet.org/content/mimiciv/) after credentialing. The code regenerates everything from the source extract.
 
