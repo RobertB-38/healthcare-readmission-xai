@@ -1,0 +1,59 @@
+# MIMIC-IV Data - NEVER COMMIT (HIPAA violation)
+data/raw/
+*.csv
+*.parquet
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials
+*.json
+*.key
+credentials/
+.env
+
+# Large files / trained models (not committed per README)
+*.h5
+*.hdf5
+*.keras
+models/
+
+# Temporary
+tmp/
+temp/
+*.log
+
+# Scratch / auto-generated, not part of the thesis repo
+.Rhistory
+catboost_info/
+colab_upload/
+Meetings Dashboard Activity*
+Claude outputs/
+docs/progress_reports/
+docs/voice_guide_and_pipeline.md
+docs/deferred_corrections.md
+docs/paper_full_draft.md
+docs/paper_draft.tex*
+docs/Updated paper draft.tex
+docs/approach_comparison_roadmap_*.md
+*.npy
+*.npy
